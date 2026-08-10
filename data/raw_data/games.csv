@@ -1,0 +1,801 @@
+game_id,game_name,developer_id,category,monetization_model,release_date,content_rating,active_flag
+G00001,Play Game 0001,D0077,Education,Ad-supported,2022-07-31,Mature 17+,Y
+G00002,Play Game 0002,D0157,Adventure,Ad-supported,2023-09-03,Mature 17+,Y
+G00003,Play Game 0003,D0170,Adventure,Free with IAP,2024-01-21,Mature 17+,Y
+G00004,Play Game 0004,D0001,Simulation,Free with IAP,2020-09-25,Teen,Y
+G00005,Play Game 0005,D0074,Racing,Subscription,2020-11-29,Everyone,Y
+G00006,Play Game 0006,D0068,Education,Subscription,2023-10-14,Teen,Y
+G00007,Play Game 0007,D0058,Puzzle,Ad-supported,2024-05-29,Everyone,Y
+G00008,Play Game 0008,D0079,Education,Subscription,2022-10-07,Teen,Y
+G00009,Play Game 0009,D0177,Racing,Subscription,2022-12-13,Mature 17+,Y
+G00010,Play Game 0010,D0113,Adventure,Paid,2021-02-27,Mature 17+,Y
+G00011,Play Game 0011,D0065,Action,Free with IAP,2025-10-09,Mature 17+,Y
+G00012,Play Game 0012,D0148,Action,Subscription,2024-01-15,Teen,Y
+G00013,Play Game 0013,D0114,Racing,Free with IAP,2021-02-11,Mature 17+,Y
+G00014,Play Game 0014,D0024,Role Playing,Free with IAP,2022-04-07,Teen,Y
+G00015,Play Game 0015,D0042,Sports,Free with IAP,2020-06-12,Teen,Y
+G00016,Play Game 0016,D0103,Casual,Free with IAP,2025-01-06,Teen,Y
+G00017,Play Game 0017,D0030,Simulation,Ad-supported,2025-12-28,Mature 17+,Y
+G00018,Play Game 0018,D0119,Simulation,Free with IAP,2020-03-10,Teen,Y
+G00019,Play Game 0019,D0128,Role Playing,Subscription,2023-09-21,Teen,Y
+G00020,Play Game 0020,D0074,Role Playing,Ad-supported,2020-07-26,Everyone,Y
+G00021,Play Game 0021,D0162,Education,Subscription,2024-03-24,Teen,Y
+G00022,Play Game 0022,D0142,Simulation,Free with IAP,2024-09-24,Teen,Y
+G00023,Play Game 0023,D0166,Puzzle,Free with IAP,2022-09-24,Mature 17+,Y
+G00024,Play Game 0024,D0107,Role Playing,Ad-supported,2023-04-09,Teen,Y
+G00025,Play Game 0025,D0099,Strategy,Ad-supported,2020-04-21,Mature 17+,Y
+G00026,Play Game 0026,D0018,Racing,Subscription,2021-05-08,Teen,Y
+G00027,Play Game 0027,D0130,Racing,Ad-supported,2022-10-31,Mature 17+,Y
+G00028,Play Game 0028,D0151,Education,Ad-supported,2020-07-06,Everyone,Y
+G00029,Play Game 0029,D0124,Sports,Free with IAP,2021-10-09,Teen,Y
+G00030,Play Game 0030,D0049,Strategy,Paid,2023-05-21,Teen,Y
+G00031,Play Game 0031,D0191,Role Playing,Subscription,2021-09-23,Teen,N
+G00032,Play Game 0032,D0167,Puzzle,Free with IAP,2025-08-03,Everyone,Y
+G00033,Play Game 0033,D0152,Sports,Ad-supported,2021-01-24,Everyone,Y
+G00034,Play Game 0034,D0117,Action,Subscription,2021-05-28,Mature 17+,Y
+G00035,Play Game 0035,D0020,Role Playing,Subscription,2023-01-12,Teen,Y
+G00036,Play Game 0036,D0102,Adventure,Ad-supported,2020-01-08,Teen,Y
+G00037,Play Game 0037,D0161,Role Playing,Ad-supported,2025-08-07,Mature 17+,Y
+G00038,Play Game 0038,D0162,Racing,Ad-supported,2024-12-27,Teen,Y
+G00039,Play Game 0039,D0195,Adventure,Free with IAP,2022-08-24,Everyone,Y
+G00040,Play Game 0040,D0015,Racing,Free with IAP,2021-03-04,Everyone,Y
+G00041,Play Game 0041,D0106,Education,Subscription,2023-12-26,Everyone,Y
+G00042,Play Game 0042,D0157,Simulation,Paid,2023-04-21,Teen,Y
+G00043,Play Game 0043,D0037,Strategy,Free with IAP,2023-02-26,Teen,Y
+G00044,Play Game 0044,D0003,Role Playing,Ad-supported,2024-03-25,Everyone,Y
+G00045,Play Game 0045,D0089,Education,Free with IAP,2021-03-31,Mature 17+,Y
+G00046,Play Game 0046,D0078,Strategy,Ad-supported,2020-08-01,Everyone,Y
+G00047,Play Game 0047,D0147,Sports,Paid,2022-09-10,Everyone,Y
+G00048,Play Game 0048,D0169,Simulation,Free with IAP,2025-06-15,Mature 17+,Y
+G00049,Play Game 0049,D0074,Strategy,Paid,2022-01-19,Everyone,Y
+G00050,Play Game 0050,D0159,Racing,Subscription,2024-06-20,Mature 17+,Y
+G00051,Play Game 0051,D0161,Action,Free with IAP,2021-01-22,Everyone,Y
+G00052,Play Game 0052,D0188,Puzzle,Free with IAP,2022-09-11,Teen,Y
+G00053,Play Game 0053,D0045,Strategy,Free with IAP,2021-11-25,Mature 17+,Y
+G00054,Play Game 0054,D0070,Puzzle,Free with IAP,2020-08-07,Teen,Y
+G00055,Play Game 0055,D0087,Adventure,Free with IAP,2025-02-27,Everyone,Y
+G00056,Play Game 0056,D0058,Simulation,Ad-supported,2021-11-25,Everyone,Y
+G00057,Play Game 0057,D0004,Racing,Free with IAP,2020-11-26,Teen,Y
+G00058,Play Game 0058,D0173,Racing,Paid,2021-11-02,Everyone,Y
+G00059,Play Game 0059,D0121,Action,Paid,2022-04-29,Mature 17+,Y
+G00060,Play Game 0060,D0017,Role Playing,Ad-supported,2022-08-13,Mature 17+,Y
+G00061,Play Game 0061,D0036,Action,Ad-supported,2022-08-04,Teen,Y
+G00062,Play Game 0062,D0061,Casual,Free with IAP,2020-11-30,Teen,Y
+G00063,Play Game 0063,D0191,Casual,Free with IAP,2024-04-09,Teen,Y
+G00064,Play Game 0064,D0126,Education,Free with IAP,2022-11-13,Everyone,Y
+G00065,Play Game 0065,D0056,Role Playing,Free with IAP,2023-05-10,Teen,Y
+G00066,Play Game 0066,D0176,Sports,Free with IAP,2021-12-24,Everyone,Y
+G00067,Play Game 0067,D0049,Adventure,Ad-supported,2020-11-26,Everyone,Y
+G00068,Play Game 0068,D0165,Education,Ad-supported,2025-06-08,Teen,Y
+G00069,Play Game 0069,D0033,Education,Free with IAP,2023-09-06,Mature 17+,Y
+G00070,Play Game 0070,D0060,Sports,Subscription,2025-12-21,Teen,Y
+G00071,Play Game 0071,D0038,Puzzle,Free with IAP,2024-01-18,Everyone,Y
+G00072,Play Game 0072,D0007,Puzzle,Free with IAP,2023-05-03,Mature 17+,Y
+G00073,Play Game 0073,D0045,Racing,Free with IAP,2021-04-13,Mature 17+,Y
+G00074,Play Game 0074,D0017,Role Playing,Free with IAP,2021-12-11,Mature 17+,Y
+G00075,Play Game 0075,D0116,Casual,Free with IAP,2025-07-08,Mature 17+,Y
+G00076,Play Game 0076,D0169,Casual,Free with IAP,2025-08-27,Everyone,N
+G00077,Play Game 0077,D0103,Simulation,Subscription,2020-07-03,Mature 17+,Y
+G00078,Play Game 0078,D0019,Adventure,Free with IAP,2024-05-04,Everyone,Y
+G00079,Play Game 0079,D0160,Education,Free with IAP,2022-05-11,Teen,N
+G00080,Play Game 0080,D0136,Racing,Free with IAP,2021-03-06,Everyone,Y
+G00081,Play Game 0081,D0030,Casual,Subscription,2023-08-05,Teen,Y
+G00082,Play Game 0082,D0059,Simulation,Free with IAP,2020-12-01,Teen,Y
+G00083,Play Game 0083,D0025,Sports,Free with IAP,2023-02-22,Teen,Y
+G00084,Play Game 0084,D0176,Role Playing,Free with IAP,2025-01-17,Everyone,Y
+G00085,Play Game 0085,D0191,Sports,Ad-supported,2025-05-01,Mature 17+,Y
+G00086,Play Game 0086,D0144,Sports,Subscription,2021-05-25,Teen,Y
+G00087,Play Game 0087,D0193,Simulation,Ad-supported,2025-06-05,Teen,Y
+G00088,Play Game 0088,D0091,Adventure,Paid,2023-08-14,Everyone,Y
+G00089,Play Game 0089,D0058,Adventure,Free with IAP,2021-11-18,Everyone,Y
+G00090,Play Game 0090,D0147,Strategy,Ad-supported,2025-09-16,Mature 17+,Y
+G00091,Play Game 0091,D0178,Racing,Free with IAP,2022-12-09,Mature 17+,Y
+G00092,Play Game 0092,D0087,Sports,Free with IAP,2024-05-25,Mature 17+,Y
+G00093,Play Game 0093,D0018,Puzzle,Subscription,2025-08-29,Everyone,Y
+G00094,Play Game 0094,D0056,Simulation,Free with IAP,2022-03-07,Everyone,Y
+G00095,Play Game 0095,D0185,Sports,Subscription,2025-01-19,Everyone,Y
+G00096,Play Game 0096,D0194,Education,Free with IAP,2025-02-01,Teen,Y
+G00097,Play Game 0097,D0109,Role Playing,Paid,2021-05-11,Teen,Y
+G00098,Play Game 0098,D0132,Adventure,Free with IAP,2024-10-04,Teen,Y
+G00099,Play Game 0099,D0152,Role Playing,Free with IAP,2022-07-18,Everyone,Y
+G00100,Play Game 0100,D0154,Action,Free with IAP,2022-08-16,Everyone,Y
+G00101,Play Game 0101,D0196,Racing,Free with IAP,2024-08-28,Everyone,Y
+G00102,Play Game 0102,D0111,Puzzle,Free with IAP,2020-01-12,Mature 17+,Y
+G00103,Play Game 0103,D0144,Sports,Free with IAP,2025-07-12,Teen,Y
+G00104,Play Game 0104,D0020,Sports,Paid,2021-06-20,Mature 17+,Y
+G00105,Play Game 0105,D0075,Adventure,Free with IAP,2022-05-12,Everyone,Y
+G00106,Play Game 0106,D0159,Role Playing,Ad-supported,2021-12-11,Everyone,Y
+G00107,Play Game 0107,D0028,Strategy,Free with IAP,2021-07-06,Mature 17+,Y
+G00108,Play Game 0108,D0080,Sports,Free with IAP,2024-02-13,Everyone,Y
+G00109,Play Game 0109,D0030,Casual,Free with IAP,2022-01-31,Teen,Y
+G00110,Play Game 0110,D0166,Puzzle,Free with IAP,2024-05-12,Teen,Y
+G00111,Play Game 0111,D0155,Puzzle,Subscription,2025-02-27,Everyone,Y
+G00112,Play Game 0112,D0161,Role Playing,Free with IAP,2020-12-20,Mature 17+,Y
+G00113,Play Game 0113,D0145,Education,Free with IAP,2022-06-17,Everyone,Y
+G00114,Play Game 0114,D0121,Role Playing,Paid,2022-12-03,Mature 17+,Y
+G00115,Play Game 0115,D0130,Adventure,Free with IAP,2020-12-07,Everyone,Y
+G00116,Play Game 0116,D0074,Adventure,Paid,2024-12-28,Mature 17+,Y
+G00117,Play Game 0117,D0099,Role Playing,Paid,2025-07-17,Teen,Y
+G00118,Play Game 0118,D0147,Strategy,Free with IAP,2020-09-01,Mature 17+,Y
+G00119,Play Game 0119,D0016,Role Playing,Free with IAP,2022-02-25,Mature 17+,Y
+G00120,Play Game 0120,D0166,Puzzle,Free with IAP,2021-02-03,Teen,Y
+G00121,Play Game 0121,D0157,Puzzle,Free with IAP,2022-10-31,Teen,Y
+G00122,Play Game 0122,D0087,Education,Free with IAP,2022-04-02,Everyone,Y
+G00123,Play Game 0123,D0143,Simulation,Free with IAP,2024-04-26,Teen,Y
+G00124,Play Game 0124,D0170,Puzzle,Ad-supported,2022-07-11,Mature 17+,Y
+G00125,Play Game 0125,D0101,Puzzle,Paid,2025-01-19,Teen,Y
+G00126,Play Game 0126,D0165,Sports,Ad-supported,2020-02-06,Everyone,Y
+G00127,Play Game 0127,D0109,Casual,Free with IAP,2021-12-08,Teen,Y
+G00128,Play Game 0128,D0055,Sports,Ad-supported,2020-07-20,Everyone,Y
+G00129,Play Game 0129,D0036,Puzzle,Free with IAP,2024-11-13,Mature 17+,Y
+G00130,Play Game 0130,D0190,Casual,Free with IAP,2022-03-24,Mature 17+,Y
+G00131,Play Game 0131,D0097,Puzzle,Free with IAP,2024-02-23,Mature 17+,Y
+G00132,Play Game 0132,D0106,Sports,Subscription,2023-05-05,Teen,Y
+G00133,Play Game 0133,D0193,Role Playing,Free with IAP,2023-04-28,Teen,Y
+G00134,Play Game 0134,D0121,Strategy,Free with IAP,2021-01-23,Teen,Y
+G00135,Play Game 0135,D0200,Simulation,Free with IAP,2021-04-23,Everyone,Y
+G00136,Play Game 0136,D0155,Puzzle,Ad-supported,2025-06-02,Mature 17+,Y
+G00137,Play Game 0137,D0096,Casual,Ad-supported,2020-03-20,Everyone,Y
+G00138,Play Game 0138,D0196,Puzzle,Free with IAP,2020-03-31,Everyone,Y
+G00139,Play Game 0139,D0024,Strategy,Ad-supported,2022-01-31,Everyone,Y
+G00140,Play Game 0140,D0102,Casual,Free with IAP,2021-09-03,Everyone,Y
+G00141,Play Game 0141,D0008,Sports,Ad-supported,2022-03-30,Everyone,Y
+G00142,Play Game 0142,D0074,Role Playing,Subscription,2024-06-12,Mature 17+,Y
+G00143,Play Game 0143,D0158,Action,Ad-supported,2025-10-16,Teen,Y
+G00144,Play Game 0144,D0039,Casual,Ad-supported,2020-02-01,Teen,Y
+G00145,Play Game 0145,D0074,Strategy,Free with IAP,2025-06-20,Everyone,Y
+G00146,Play Game 0146,D0160,Role Playing,Free with IAP,2020-05-25,Mature 17+,Y
+G00147,Play Game 0147,D0162,Casual,Paid,2024-05-23,Teen,Y
+G00148,Play Game 0148,D0158,Sports,Free with IAP,2021-05-01,Everyone,Y
+G00149,Play Game 0149,D0022,Casual,Ad-supported,2025-03-30,Mature 17+,Y
+G00150,Play Game 0150,D0130,Casual,Free with IAP,2020-09-24,Everyone,Y
+G00151,Play Game 0151,D0096,Racing,Subscription,2021-12-31,Everyone,Y
+G00152,Play Game 0152,D0188,Adventure,Subscription,2022-04-11,Everyone,Y
+G00153,Play Game 0153,D0140,Sports,Ad-supported,2024-01-15,Mature 17+,Y
+G00154,Play Game 0154,D0179,Role Playing,Paid,2024-06-28,Everyone,Y
+G00155,Play Game 0155,D0118,Action,Free with IAP,2025-07-06,Everyone,Y
+G00156,Play Game 0156,D0081,Racing,Free with IAP,2020-09-10,Teen,Y
+G00157,Play Game 0157,D0166,Strategy,Free with IAP,2025-06-20,Mature 17+,Y
+G00158,Play Game 0158,D0032,Sports,Free with IAP,2021-07-08,Mature 17+,Y
+G00159,Play Game 0159,D0099,Sports,Ad-supported,2020-06-09,Mature 17+,Y
+G00160,Play Game 0160,D0133,Racing,Ad-supported,2021-03-30,Everyone,Y
+G00161,Play Game 0161,D0047,Casual,Free with IAP,2024-11-07,Everyone,Y
+G00162,Play Game 0162,D0076,Racing,Free with IAP,2021-03-23,Everyone,Y
+G00163,Play Game 0163,D0090,Role Playing,Free with IAP,2022-01-18,Mature 17+,N
+G00164,Play Game 0164,D0071,Action,Free with IAP,2021-06-13,Teen,Y
+G00165,Play Game 0165,D0192,Puzzle,Ad-supported,2024-05-27,Mature 17+,Y
+G00166,Play Game 0166,D0113,Action,Free with IAP,2023-05-11,Mature 17+,Y
+G00167,Play Game 0167,D0099,Education,Free with IAP,2024-04-13,Mature 17+,Y
+G00168,Play Game 0168,D0095,Sports,Free with IAP,2025-02-21,Mature 17+,Y
+G00169,Play Game 0169,D0094,Simulation,Free with IAP,2022-11-17,Everyone,Y
+G00170,Play Game 0170,D0007,Puzzle,Free with IAP,2021-08-30,Mature 17+,Y
+G00171,Play Game 0171,D0199,Racing,Subscription,2023-08-07,Mature 17+,Y
+G00172,Play Game 0172,D0126,Strategy,Free with IAP,2025-03-04,Teen,Y
+G00173,Play Game 0173,D0183,Role Playing,Ad-supported,2022-06-02,Mature 17+,Y
+G00174,Play Game 0174,D0017,Casual,Free with IAP,2022-08-22,Everyone,Y
+G00175,Play Game 0175,D0180,Puzzle,Subscription,2020-04-19,Everyone,Y
+G00176,Play Game 0176,D0052,Puzzle,Free with IAP,2020-06-18,Everyone,Y
+G00177,Play Game 0177,D0147,Sports,Free with IAP,2024-07-19,Mature 17+,Y
+G00178,Play Game 0178,D0017,Racing,Free with IAP,2020-08-20,Mature 17+,Y
+G00179,Play Game 0179,D0105,Education,Free with IAP,2022-06-13,Mature 17+,Y
+G00180,Play Game 0180,D0120,Casual,Free with IAP,2023-12-18,Everyone,Y
+G00181,Play Game 0181,D0015,Adventure,Free with IAP,2022-08-05,Everyone,Y
+G00182,Play Game 0182,D0182,Strategy,Free with IAP,2020-03-08,Teen,Y
+G00183,Play Game 0183,D0065,Strategy,Paid,2022-12-04,Everyone,Y
+G00184,Play Game 0184,D0158,Casual,Free with IAP,2024-02-11,Mature 17+,Y
+G00185,Play Game 0185,D0040,Puzzle,Subscription,2022-03-21,Mature 17+,Y
+G00186,Play Game 0186,D0008,Adventure,Free with IAP,2023-01-13,Mature 17+,Y
+G00187,Play Game 0187,D0147,Simulation,Paid,2025-08-30,Teen,Y
+G00188,Play Game 0188,D0140,Racing,Paid,2022-08-13,Teen,Y
+G00189,Play Game 0189,D0176,Simulation,Free with IAP,2025-03-09,Mature 17+,Y
+G00190,Play Game 0190,D0113,Simulation,Free with IAP,2023-09-19,Teen,Y
+G00191,Play Game 0191,D0081,Sports,Subscription,2022-02-17,Teen,Y
+G00192,Play Game 0192,D0095,Casual,Paid,2022-06-04,Everyone,Y
+G00193,Play Game 0193,D0069,Role Playing,Free with IAP,2024-12-01,Everyone,Y
+G00194,Play Game 0194,D0099,Education,Free with IAP,2024-03-18,Teen,Y
+G00195,Play Game 0195,D0185,Sports,Free with IAP,2024-03-20,Teen,N
+G00196,Play Game 0196,D0120,Role Playing,Ad-supported,2020-06-04,Everyone,Y
+G00197,Play Game 0197,D0101,Casual,Free with IAP,2023-04-21,Everyone,Y
+G00198,Play Game 0198,D0013,Action,Free with IAP,2020-09-22,Teen,Y
+G00199,Play Game 0199,D0028,Simulation,Free with IAP,2023-01-14,Mature 17+,Y
+G00200,Play Game 0200,D0104,Sports,Free with IAP,2025-06-06,Mature 17+,Y
+G00201,Play Game 0201,D0093,Casual,Free with IAP,2021-09-02,Mature 17+,Y
+G00202,Play Game 0202,D0141,Racing,Ad-supported,2024-09-02,Everyone,Y
+G00203,Play Game 0203,D0101,Sports,Subscription,2022-03-15,Mature 17+,Y
+G00204,Play Game 0204,D0194,Puzzle,Free with IAP,2020-04-17,Teen,Y
+G00205,Play Game 0205,D0012,Action,Free with IAP,2022-04-08,Teen,Y
+G00206,Play Game 0206,D0039,Education,Ad-supported,2024-06-08,Teen,Y
+G00207,Play Game 0207,D0082,Puzzle,Free with IAP,2022-08-25,Mature 17+,Y
+G00208,Play Game 0208,D0131,Casual,Free with IAP,2022-08-23,Teen,Y
+G00209,Play Game 0209,D0095,Sports,Subscription,2021-05-01,Mature 17+,Y
+G00210,Play Game 0210,D0186,Action,Paid,2023-01-10,Mature 17+,Y
+G00211,Play Game 0211,D0199,Education,Paid,2025-06-05,Mature 17+,Y
+G00212,Play Game 0212,D0135,Education,Subscription,2021-09-27,Everyone,Y
+G00213,Play Game 0213,D0063,Action,Paid,2024-10-08,Everyone,Y
+G00214,Play Game 0214,D0081,Simulation,Free with IAP,2023-09-19,Teen,Y
+G00215,Play Game 0215,D0157,Role Playing,Ad-supported,2025-04-21,Mature 17+,Y
+G00216,Play Game 0216,D0054,Casual,Free with IAP,2020-08-21,Mature 17+,Y
+G00217,Play Game 0217,D0045,Role Playing,Ad-supported,2022-03-01,Mature 17+,Y
+G00218,Play Game 0218,D0198,Racing,Paid,2023-11-06,Everyone,Y
+G00219,Play Game 0219,D0077,Strategy,Ad-supported,2022-08-31,Teen,Y
+G00220,Play Game 0220,D0177,Role Playing,Free with IAP,2022-02-03,Mature 17+,Y
+G00221,Play Game 0221,D0185,Racing,Free with IAP,2021-09-29,Teen,Y
+G00222,Play Game 0222,D0198,Puzzle,Free with IAP,2022-10-11,Mature 17+,Y
+G00223,Play Game 0223,D0114,Racing,Subscription,2023-08-09,Everyone,Y
+G00224,Play Game 0224,D0070,Casual,Subscription,2024-06-18,Everyone,Y
+G00225,Play Game 0225,D0151,Strategy,Free with IAP,2020-01-18,Everyone,Y
+G00226,Play Game 0226,D0014,Adventure,Free with IAP,2020-09-15,Everyone,Y
+G00227,Play Game 0227,D0036,Action,Ad-supported,2024-03-26,Teen,Y
+G00228,Play Game 0228,D0122,Role Playing,Subscription,2022-10-13,Teen,Y
+G00229,Play Game 0229,D0016,Adventure,Subscription,2023-05-26,Mature 17+,Y
+G00230,Play Game 0230,D0010,Puzzle,Free with IAP,2024-01-12,Everyone,N
+G00231,Play Game 0231,D0102,Role Playing,Free with IAP,2022-10-04,Everyone,Y
+G00232,Play Game 0232,D0146,Education,Free with IAP,2022-03-31,Teen,Y
+G00233,Play Game 0233,D0165,Casual,Free with IAP,2024-07-01,Mature 17+,Y
+G00234,Play Game 0234,D0050,Adventure,Free with IAP,2020-11-09,Mature 17+,Y
+G00235,Play Game 0235,D0048,Action,Subscription,2022-09-11,Mature 17+,Y
+G00236,Play Game 0236,D0050,Puzzle,Paid,2021-06-16,Teen,Y
+G00237,Play Game 0237,D0023,Simulation,Subscription,2023-12-07,Everyone,Y
+G00238,Play Game 0238,D0064,Action,Free with IAP,2023-05-13,Teen,Y
+G00239,Play Game 0239,D0085,Racing,Paid,2025-11-16,Teen,Y
+G00240,Play Game 0240,D0178,Strategy,Free with IAP,2024-09-04,Teen,Y
+G00241,Play Game 0241,D0104,Casual,Ad-supported,2022-07-08,Mature 17+,Y
+G00242,Play Game 0242,D0076,Sports,Paid,2023-07-19,Everyone,Y
+G00243,Play Game 0243,D0117,Education,Free with IAP,2020-09-21,Mature 17+,Y
+G00244,Play Game 0244,D0056,Strategy,Subscription,2025-01-31,Mature 17+,Y
+G00245,Play Game 0245,D0181,Sports,Free with IAP,2024-09-29,Everyone,Y
+G00246,Play Game 0246,D0130,Strategy,Paid,2024-04-28,Everyone,Y
+G00247,Play Game 0247,D0134,Role Playing,Free with IAP,2023-09-13,Mature 17+,Y
+G00248,Play Game 0248,D0024,Casual,Free with IAP,2025-05-19,Teen,Y
+G00249,Play Game 0249,D0107,Role Playing,Paid,2020-10-26,Mature 17+,Y
+G00250,Play Game 0250,D0186,Action,Free with IAP,2025-12-20,Mature 17+,Y
+G00251,Play Game 0251,D0019,Action,Free with IAP,2025-04-15,Mature 17+,N
+G00252,Play Game 0252,D0018,Role Playing,Free with IAP,2021-06-02,Everyone,Y
+G00253,Play Game 0253,D0197,Simulation,Free with IAP,2021-09-18,Teen,Y
+G00254,Play Game 0254,D0097,Simulation,Free with IAP,2024-07-06,Mature 17+,Y
+G00255,Play Game 0255,D0031,Puzzle,Ad-supported,2021-08-06,Mature 17+,Y
+G00256,Play Game 0256,D0058,Action,Subscription,2022-08-28,Teen,Y
+G00257,Play Game 0257,D0140,Simulation,Free with IAP,2023-06-06,Everyone,Y
+G00258,Play Game 0258,D0040,Racing,Free with IAP,2024-09-26,Everyone,Y
+G00259,Play Game 0259,D0108,Education,Subscription,2025-10-29,Everyone,Y
+G00260,Play Game 0260,D0026,Education,Free with IAP,2025-06-16,Everyone,Y
+G00261,Play Game 0261,D0103,Role Playing,Free with IAP,2023-07-27,Everyone,Y
+G00262,Play Game 0262,D0075,Strategy,Ad-supported,2022-06-05,Mature 17+,Y
+G00263,Play Game 0263,D0173,Sports,Free with IAP,2024-05-25,Mature 17+,Y
+G00264,Play Game 0264,D0106,Racing,Free with IAP,2024-01-15,Mature 17+,Y
+G00265,Play Game 0265,D0143,Role Playing,Free with IAP,2022-02-21,Mature 17+,Y
+G00266,Play Game 0266,D0135,Sports,Subscription,2021-06-04,Everyone,Y
+G00267,Play Game 0267,D0048,Casual,Free with IAP,2023-06-23,Teen,Y
+G00268,Play Game 0268,D0037,Role Playing,Ad-supported,2021-05-17,Teen,Y
+G00269,Play Game 0269,D0035,Simulation,Free with IAP,2023-09-22,Teen,Y
+G00270,Play Game 0270,D0116,Sports,Free with IAP,2023-11-13,Everyone,Y
+G00271,Play Game 0271,D0173,Education,Paid,2025-03-09,Everyone,Y
+G00272,Play Game 0272,D0151,Casual,Free with IAP,2023-08-30,Teen,Y
+G00273,Play Game 0273,D0004,Strategy,Ad-supported,2024-09-08,Mature 17+,N
+G00274,Play Game 0274,D0123,Strategy,Subscription,2023-09-17,Teen,Y
+G00275,Play Game 0275,D0142,Sports,Subscription,2021-09-25,Teen,Y
+G00276,Play Game 0276,D0092,Racing,Free with IAP,2020-04-02,Teen,Y
+G00277,Play Game 0277,D0185,Role Playing,Subscription,2022-05-31,Everyone,Y
+G00278,Play Game 0278,D0106,Action,Paid,2023-07-10,Mature 17+,Y
+G00279,Play Game 0279,D0067,Casual,Ad-supported,2021-04-27,Teen,Y
+G00280,Play Game 0280,D0085,Strategy,Free with IAP,2023-04-01,Teen,Y
+G00281,Play Game 0281,D0176,Sports,Free with IAP,2020-07-10,Mature 17+,Y
+G00282,Play Game 0282,D0126,Role Playing,Free with IAP,2022-01-20,Everyone,Y
+G00283,Play Game 0283,D0140,Role Playing,Free with IAP,2025-05-06,Mature 17+,Y
+G00284,Play Game 0284,D0020,Action,Subscription,2021-05-18,Everyone,Y
+G00285,Play Game 0285,D0060,Adventure,Subscription,2025-11-25,Everyone,Y
+G00286,Play Game 0286,D0096,Action,Paid,2020-08-01,Mature 17+,Y
+G00287,Play Game 0287,D0002,Casual,Paid,2025-11-14,Everyone,Y
+G00288,Play Game 0288,D0071,Casual,Ad-supported,2025-10-23,Mature 17+,Y
+G00289,Play Game 0289,D0173,Simulation,Ad-supported,2023-12-29,Everyone,Y
+G00290,Play Game 0290,D0135,Puzzle,Free with IAP,2020-02-06,Teen,Y
+G00291,Play Game 0291,D0069,Simulation,Free with IAP,2021-06-13,Teen,Y
+G00292,Play Game 0292,D0179,Strategy,Free with IAP,2025-02-05,Mature 17+,N
+G00293,Play Game 0293,D0167,Action,Free with IAP,2021-10-01,Teen,Y
+G00294,Play Game 0294,D0015,Action,Subscription,2025-01-28,Teen,Y
+G00295,Play Game 0295,D0166,Sports,Paid,2024-12-07,Mature 17+,Y
+G00296,Play Game 0296,D0059,Strategy,Ad-supported,2020-09-02,Teen,Y
+G00297,Play Game 0297,D0020,Racing,Ad-supported,2025-08-20,Everyone,Y
+G00298,Play Game 0298,D0081,Action,Ad-supported,2024-05-21,Mature 17+,Y
+G00299,Play Game 0299,D0020,Racing,Free with IAP,2023-04-23,Mature 17+,Y
+G00300,Play Game 0300,D0100,Casual,Free with IAP,2024-06-07,Mature 17+,Y
+G00301,Play Game 0301,D0129,Sports,Free with IAP,2021-02-06,Everyone,Y
+G00302,Play Game 0302,D0088,Education,Subscription,2021-07-22,Teen,Y
+G00303,Play Game 0303,D0070,Role Playing,Free with IAP,2022-01-05,Mature 17+,Y
+G00304,Play Game 0304,D0111,Puzzle,Subscription,2021-09-28,Everyone,Y
+G00305,Play Game 0305,D0076,Strategy,Subscription,2025-01-30,Teen,Y
+G00306,Play Game 0306,D0183,Puzzle,Subscription,2022-06-14,Teen,Y
+G00307,Play Game 0307,D0002,Racing,Free with IAP,2022-12-24,Everyone,Y
+G00308,Play Game 0308,D0048,Simulation,Free with IAP,2020-04-04,Teen,Y
+G00309,Play Game 0309,D0023,Sports,Paid,2022-05-14,Teen,Y
+G00310,Play Game 0310,D0106,Simulation,Subscription,2023-04-13,Mature 17+,Y
+G00311,Play Game 0311,D0176,Simulation,Free with IAP,2022-12-27,Teen,Y
+G00312,Play Game 0312,D0038,Adventure,Free with IAP,2022-11-28,Teen,Y
+G00313,Play Game 0313,D0020,Sports,Free with IAP,2023-03-28,Mature 17+,Y
+G00314,Play Game 0314,D0153,Education,Free with IAP,2024-10-20,Everyone,Y
+G00315,Play Game 0315,D0102,Sports,Ad-supported,2021-09-28,Teen,Y
+G00316,Play Game 0316,D0111,Education,Free with IAP,2022-05-29,Mature 17+,Y
+G00317,Play Game 0317,D0052,Role Playing,Free with IAP,2021-07-15,Teen,Y
+G00318,Play Game 0318,D0178,Role Playing,Ad-supported,2023-04-15,Teen,Y
+G00319,Play Game 0319,D0101,Sports,Free with IAP,2023-10-06,Mature 17+,N
+G00320,Play Game 0320,D0047,Casual,Free with IAP,2020-10-29,Mature 17+,Y
+G00321,Play Game 0321,D0075,Adventure,Ad-supported,2021-06-01,Mature 17+,Y
+G00322,Play Game 0322,D0163,Racing,Free with IAP,2024-04-10,Mature 17+,Y
+G00323,Play Game 0323,D0097,Adventure,Free with IAP,2020-08-18,Mature 17+,Y
+G00324,Play Game 0324,D0130,Simulation,Free with IAP,2021-12-21,Mature 17+,Y
+G00325,Play Game 0325,D0138,Education,Paid,2025-01-18,Everyone,Y
+G00326,Play Game 0326,D0169,Sports,Free with IAP,2025-07-04,Mature 17+,N
+G00327,Play Game 0327,D0174,Simulation,Ad-supported,2022-04-14,Teen,Y
+G00328,Play Game 0328,D0026,Racing,Free with IAP,2020-03-09,Mature 17+,Y
+G00329,Play Game 0329,D0148,Strategy,Free with IAP,2021-08-13,Teen,Y
+G00330,Play Game 0330,D0151,Casual,Free with IAP,2025-09-23,Teen,Y
+G00331,Play Game 0331,D0107,Adventure,Free with IAP,2024-05-31,Teen,Y
+G00332,Play Game 0332,D0117,Strategy,Free with IAP,2022-02-05,Teen,Y
+G00333,Play Game 0333,D0185,Role Playing,Free with IAP,2022-08-21,Everyone,Y
+G00334,Play Game 0334,D0030,Action,Ad-supported,2024-10-11,Mature 17+,Y
+G00335,Play Game 0335,D0190,Strategy,Free with IAP,2024-03-17,Teen,Y
+G00336,Play Game 0336,D0119,Strategy,Subscription,2023-12-08,Everyone,Y
+G00337,Play Game 0337,D0111,Simulation,Free with IAP,2023-10-16,Teen,Y
+G00338,Play Game 0338,D0100,Action,Subscription,2023-09-12,Teen,Y
+G00339,Play Game 0339,D0017,Education,Free with IAP,2019-12-25,Everyone,Y
+G00340,Play Game 0340,D0051,Role Playing,Free with IAP,2020-07-07,Mature 17+,Y
+G00341,Play Game 0341,D0081,Education,Free with IAP,2021-08-08,Mature 17+,Y
+G00342,Play Game 0342,D0091,Role Playing,Paid,2022-09-01,Mature 17+,Y
+G00343,Play Game 0343,D0173,Puzzle,Free with IAP,2023-04-30,Teen,Y
+G00344,Play Game 0344,D0096,Puzzle,Free with IAP,2021-04-24,Mature 17+,Y
+G00345,Play Game 0345,D0099,Simulation,Free with IAP,2024-01-23,Mature 17+,Y
+G00346,Play Game 0346,D0074,Puzzle,Free with IAP,2020-12-11,Mature 17+,Y
+G00347,Play Game 0347,D0092,Action,Free with IAP,2023-10-25,Teen,Y
+G00348,Play Game 0348,D0130,Role Playing,Free with IAP,2020-06-27,Teen,Y
+G00349,Play Game 0349,D0114,Role Playing,Free with IAP,2025-08-28,Everyone,Y
+G00350,Play Game 0350,D0071,Strategy,Free with IAP,2024-02-13,Teen,Y
+G00351,Play Game 0351,D0198,Role Playing,Free with IAP,2024-09-25,Mature 17+,Y
+G00352,Play Game 0352,D0199,Casual,Ad-supported,2021-11-21,Mature 17+,Y
+G00353,Play Game 0353,D0011,Role Playing,Free with IAP,2021-03-27,Everyone,Y
+G00354,Play Game 0354,D0168,Strategy,Free with IAP,2025-08-22,Teen,Y
+G00355,Play Game 0355,D0023,Role Playing,Ad-supported,2024-09-08,Everyone,Y
+G00356,Play Game 0356,D0189,Education,Subscription,2021-03-15,Everyone,Y
+G00357,Play Game 0357,D0053,Strategy,Ad-supported,2022-01-26,Mature 17+,Y
+G00358,Play Game 0358,D0138,Puzzle,Free with IAP,2022-09-21,Teen,Y
+G00359,Play Game 0359,D0132,Adventure,Free with IAP,2021-05-22,Everyone,N
+G00360,Play Game 0360,D0168,Puzzle,Subscription,2024-07-07,Everyone,Y
+G00361,Play Game 0361,D0083,Strategy,Subscription,2021-08-07,Teen,Y
+G00362,Play Game 0362,D0162,Racing,Paid,2021-10-18,Teen,Y
+G00363,Play Game 0363,D0197,Adventure,Free with IAP,2022-11-19,Mature 17+,Y
+G00364,Play Game 0364,D0095,Role Playing,Ad-supported,2022-05-02,Mature 17+,Y
+G00365,Play Game 0365,D0199,Adventure,Subscription,2020-11-11,Mature 17+,Y
+G00366,Play Game 0366,D0092,Adventure,Subscription,2021-07-17,Everyone,Y
+G00367,Play Game 0367,D0055,Role Playing,Free with IAP,2022-10-28,Teen,Y
+G00368,Play Game 0368,D0034,Education,Ad-supported,2022-02-24,Mature 17+,Y
+G00369,Play Game 0369,D0012,Adventure,Paid,2020-11-06,Everyone,Y
+G00370,Play Game 0370,D0041,Role Playing,Free with IAP,2021-03-16,Everyone,N
+G00371,Play Game 0371,D0034,Racing,Free with IAP,2022-12-06,Everyone,Y
+G00372,Play Game 0372,D0065,Adventure,Free with IAP,2024-02-24,Everyone,Y
+G00373,Play Game 0373,D0079,Strategy,Free with IAP,2024-12-24,Mature 17+,Y
+G00374,Play Game 0374,D0055,Role Playing,Free with IAP,2023-06-20,Mature 17+,Y
+G00375,Play Game 0375,D0003,Action,Subscription,2024-08-26,Teen,Y
+G00376,Play Game 0376,D0123,Adventure,Free with IAP,2025-01-01,Mature 17+,Y
+G00377,Play Game 0377,D0027,Sports,Free with IAP,2022-08-25,Everyone,Y
+G00378,Play Game 0378,D0193,Puzzle,Paid,2024-05-26,Everyone,Y
+G00379,Play Game 0379,D0003,Education,Subscription,2021-01-25,Teen,Y
+G00380,Play Game 0380,D0161,Puzzle,Ad-supported,2021-01-15,Everyone,Y
+G00381,Play Game 0381,D0026,Puzzle,Subscription,2021-09-12,Teen,Y
+G00382,Play Game 0382,D0081,Puzzle,Free with IAP,2025-01-21,Everyone,Y
+G00383,Play Game 0383,D0154,Education,Free with IAP,2025-09-14,Mature 17+,Y
+G00384,Play Game 0384,D0053,Casual,Paid,2023-11-21,Mature 17+,Y
+G00385,Play Game 0385,D0166,Action,Subscription,2023-04-27,Teen,Y
+G00386,Play Game 0386,D0062,Role Playing,Paid,2025-03-17,Mature 17+,Y
+G00387,Play Game 0387,D0004,Sports,Ad-supported,2024-07-10,Teen,Y
+G00388,Play Game 0388,D0146,Simulation,Free with IAP,2024-01-25,Teen,Y
+G00389,Play Game 0389,D0198,Adventure,Free with IAP,2025-03-31,Everyone,Y
+G00390,Play Game 0390,D0011,Action,Ad-supported,2021-07-16,Mature 17+,Y
+G00391,Play Game 0391,D0183,Casual,Subscription,2021-04-03,Mature 17+,Y
+G00392,Play Game 0392,D0164,Casual,Free with IAP,2024-04-16,Teen,Y
+G00393,Play Game 0393,D0021,Casual,Ad-supported,2024-04-05,Mature 17+,Y
+G00394,Play Game 0394,D0151,Adventure,Free with IAP,2021-02-05,Mature 17+,Y
+G00395,Play Game 0395,D0062,Action,Free with IAP,2021-02-17,Everyone,Y
+G00396,Play Game 0396,D0156,Action,Free with IAP,2024-01-13,Everyone,Y
+G00397,Play Game 0397,D0036,Action,Free with IAP,2022-02-11,Mature 17+,Y
+G00398,Play Game 0398,D0185,Racing,Free with IAP,2024-07-31,Mature 17+,Y
+G00399,Play Game 0399,D0069,Adventure,Subscription,2025-09-03,Teen,Y
+G00400,Play Game 0400,D0070,Casual,Free with IAP,2025-02-20,Teen,Y
+G00401,Play Game 0401,D0093,Action,Free with IAP,2024-02-18,Teen,Y
+G00402,Play Game 0402,D0198,Adventure,Ad-supported,2024-09-16,Everyone,Y
+G00403,Play Game 0403,D0001,Action,Ad-supported,2025-11-12,Everyone,Y
+G00404,Play Game 0404,D0094,Simulation,Ad-supported,2023-12-30,Everyone,Y
+G00405,Play Game 0405,D0183,Simulation,Free with IAP,2023-03-22,Teen,Y
+G00406,Play Game 0406,D0082,Racing,Ad-supported,2021-10-27,Everyone,Y
+G00407,Play Game 0407,D0014,Puzzle,Free with IAP,2020-03-21,Everyone,Y
+G00408,Play Game 0408,D0018,Role Playing,Ad-supported,2022-07-09,Teen,Y
+G00409,Play Game 0409,D0117,Action,Free with IAP,2022-09-25,Mature 17+,Y
+G00410,Play Game 0410,D0190,Education,Free with IAP,2021-11-15,Mature 17+,Y
+G00411,Play Game 0411,D0198,Strategy,Subscription,2023-04-03,Everyone,Y
+G00412,Play Game 0412,D0105,Action,Free with IAP,2022-02-13,Mature 17+,Y
+G00413,Play Game 0413,D0003,Sports,Free with IAP,2021-10-13,Mature 17+,Y
+G00414,Play Game 0414,D0027,Strategy,Free with IAP,2023-05-02,Teen,Y
+G00415,Play Game 0415,D0016,Puzzle,Subscription,2024-12-16,Everyone,Y
+G00416,Play Game 0416,D0134,Simulation,Subscription,2021-10-29,Teen,Y
+G00417,Play Game 0417,D0022,Education,Free with IAP,2024-07-04,Mature 17+,Y
+G00418,Play Game 0418,D0020,Education,Paid,2021-02-15,Mature 17+,Y
+G00419,Play Game 0419,D0061,Racing,Free with IAP,2022-06-21,Teen,Y
+G00420,Play Game 0420,D0189,Sports,Free with IAP,2022-12-15,Everyone,Y
+G00421,Play Game 0421,D0052,Puzzle,Subscription,2024-10-12,Everyone,Y
+G00422,Play Game 0422,D0116,Role Playing,Free with IAP,2024-08-25,Mature 17+,Y
+G00423,Play Game 0423,D0198,Strategy,Free with IAP,2020-10-22,Teen,Y
+G00424,Play Game 0424,D0024,Puzzle,Ad-supported,2022-08-04,Mature 17+,Y
+G00425,Play Game 0425,D0011,Strategy,Ad-supported,2022-04-30,Everyone,Y
+G00426,Play Game 0426,D0064,Sports,Free with IAP,2025-06-15,Mature 17+,Y
+G00427,Play Game 0427,D0045,Action,Ad-supported,2020-12-06,Mature 17+,Y
+G00428,Play Game 0428,D0064,Adventure,Free with IAP,2024-06-08,Everyone,Y
+G00429,Play Game 0429,D0200,Strategy,Free with IAP,2021-07-06,Teen,Y
+G00430,Play Game 0430,D0166,Adventure,Paid,2023-02-06,Everyone,Y
+G00431,Play Game 0431,D0017,Strategy,Ad-supported,2021-01-11,Everyone,Y
+G00432,Play Game 0432,D0085,Adventure,Free with IAP,2020-10-31,Everyone,Y
+G00433,Play Game 0433,D0147,Simulation,Ad-supported,2021-07-29,Teen,Y
+G00434,Play Game 0434,D0175,Simulation,Free with IAP,2023-08-06,Everyone,Y
+G00435,Play Game 0435,D0115,Puzzle,Free with IAP,2023-04-01,Mature 17+,Y
+G00436,Play Game 0436,D0106,Casual,Free with IAP,2025-01-07,Teen,Y
+G00437,Play Game 0437,D0108,Strategy,Paid,2020-02-09,Everyone,Y
+G00438,Play Game 0438,D0140,Action,Ad-supported,2021-12-23,Teen,Y
+G00439,Play Game 0439,D0125,Sports,Ad-supported,2020-05-15,Teen,Y
+G00440,Play Game 0440,D0047,Action,Free with IAP,2023-07-19,Everyone,Y
+G00441,Play Game 0441,D0200,Racing,Free with IAP,2020-09-17,Mature 17+,Y
+G00442,Play Game 0442,D0150,Strategy,Ad-supported,2024-11-17,Everyone,Y
+G00443,Play Game 0443,D0069,Casual,Ad-supported,2025-05-17,Everyone,Y
+G00444,Play Game 0444,D0100,Sports,Ad-supported,2024-01-21,Everyone,Y
+G00445,Play Game 0445,D0082,Sports,Ad-supported,2025-09-08,Mature 17+,Y
+G00446,Play Game 0446,D0146,Education,Free with IAP,2023-11-22,Teen,Y
+G00447,Play Game 0447,D0045,Role Playing,Free with IAP,2025-05-16,Everyone,Y
+G00448,Play Game 0448,D0006,Casual,Free with IAP,2022-04-14,Mature 17+,Y
+G00449,Play Game 0449,D0034,Sports,Subscription,2022-05-17,Everyone,Y
+G00450,Play Game 0450,D0151,Puzzle,Subscription,2020-02-07,Teen,Y
+G00451,Play Game 0451,D0096,Simulation,Paid,2022-03-25,Teen,Y
+G00452,Play Game 0452,D0041,Simulation,Subscription,2020-07-16,Mature 17+,Y
+G00453,Play Game 0453,D0182,Casual,Subscription,2022-01-01,Everyone,Y
+G00454,Play Game 0454,D0045,Simulation,Free with IAP,2022-09-13,Everyone,Y
+G00455,Play Game 0455,D0001,Education,Free with IAP,2025-08-22,Everyone,Y
+G00456,Play Game 0456,D0157,Strategy,Paid,2024-11-01,Teen,Y
+G00457,Play Game 0457,D0191,Adventure,Free with IAP,2022-06-03,Everyone,Y
+G00458,Play Game 0458,D0023,Sports,Free with IAP,2023-01-11,Everyone,Y
+G00459,Play Game 0459,D0018,Sports,Free with IAP,2024-10-16,Mature 17+,Y
+G00460,Play Game 0460,D0099,Role Playing,Subscription,2024-02-20,Teen,Y
+G00461,Play Game 0461,D0097,Sports,Free with IAP,2024-11-12,Teen,Y
+G00462,Play Game 0462,D0148,Strategy,Free with IAP,2025-03-06,Everyone,Y
+G00463,Play Game 0463,D0082,Racing,Ad-supported,2025-03-04,Teen,Y
+G00464,Play Game 0464,D0097,Puzzle,Subscription,2024-12-16,Teen,Y
+G00465,Play Game 0465,D0158,Role Playing,Subscription,2021-03-02,Mature 17+,Y
+G00466,Play Game 0466,D0112,Puzzle,Free with IAP,2022-04-16,Everyone,Y
+G00467,Play Game 0467,D0105,Casual,Subscription,2023-01-11,Mature 17+,Y
+G00468,Play Game 0468,D0061,Adventure,Free with IAP,2020-07-01,Everyone,Y
+G00469,Play Game 0469,D0001,Simulation,Free with IAP,2020-08-13,Everyone,Y
+G00470,Play Game 0470,D0053,Puzzle,Paid,2025-01-31,Teen,Y
+G00471,Play Game 0471,D0079,Simulation,Free with IAP,2023-01-12,Everyone,Y
+G00472,Play Game 0472,D0100,Puzzle,Free with IAP,2021-09-22,Teen,Y
+G00473,Play Game 0473,D0012,Racing,Free with IAP,2023-01-19,Everyone,Y
+G00474,Play Game 0474,D0145,Action,Free with IAP,2024-12-01,Everyone,Y
+G00475,Play Game 0475,D0139,Simulation,Ad-supported,2023-06-15,Mature 17+,Y
+G00476,Play Game 0476,D0100,Casual,Free with IAP,2019-12-31,Mature 17+,Y
+G00477,Play Game 0477,D0122,Education,Ad-supported,2020-08-30,Teen,Y
+G00478,Play Game 0478,D0183,Action,Free with IAP,2020-03-17,Mature 17+,Y
+G00479,Play Game 0479,D0159,Puzzle,Free with IAP,2020-12-19,Everyone,Y
+G00480,Play Game 0480,D0043,Strategy,Ad-supported,2024-08-03,Everyone,Y
+G00481,Play Game 0481,D0175,Simulation,Free with IAP,2024-05-06,Mature 17+,Y
+G00482,Play Game 0482,D0187,Adventure,Free with IAP,2021-07-19,Mature 17+,Y
+G00483,Play Game 0483,D0071,Casual,Free with IAP,2025-11-12,Mature 17+,Y
+G00484,Play Game 0484,D0134,Simulation,Free with IAP,2024-04-29,Everyone,Y
+G00485,Play Game 0485,D0150,Adventure,Ad-supported,2024-11-14,Teen,Y
+G00486,Play Game 0486,D0089,Simulation,Free with IAP,2020-07-23,Mature 17+,Y
+G00487,Play Game 0487,D0010,Puzzle,Free with IAP,2024-05-22,Mature 17+,Y
+G00488,Play Game 0488,D0178,Simulation,Free with IAP,2022-04-15,Mature 17+,Y
+G00489,Play Game 0489,D0191,Role Playing,Ad-supported,2021-10-29,Everyone,Y
+G00490,Play Game 0490,D0078,Racing,Free with IAP,2020-06-28,Mature 17+,Y
+G00491,Play Game 0491,D0059,Puzzle,Free with IAP,2021-01-13,Teen,Y
+G00492,Play Game 0492,D0107,Education,Paid,2023-11-24,Teen,Y
+G00493,Play Game 0493,D0105,Role Playing,Subscription,2021-10-23,Everyone,Y
+G00494,Play Game 0494,D0041,Adventure,Free with IAP,2020-04-27,Teen,Y
+G00495,Play Game 0495,D0135,Education,Free with IAP,2023-11-04,Everyone,Y
+G00496,Play Game 0496,D0064,Action,Free with IAP,2021-12-17,Mature 17+,Y
+G00497,Play Game 0497,D0095,Role Playing,Free with IAP,2024-08-12,Mature 17+,Y
+G00498,Play Game 0498,D0096,Role Playing,Paid,2024-01-05,Teen,Y
+G00499,Play Game 0499,D0090,Sports,Free with IAP,2023-02-07,Mature 17+,Y
+G00500,Play Game 0500,D0024,Racing,Free with IAP,2025-06-12,Everyone,Y
+G00501,Play Game 0501,D0200,Strategy,Ad-supported,2023-06-24,Mature 17+,Y
+G00502,Play Game 0502,D0167,Simulation,Free with IAP,2025-11-26,Teen,Y
+G00503,Play Game 0503,D0166,Puzzle,Paid,2025-11-28,Everyone,Y
+G00504,Play Game 0504,D0079,Racing,Free with IAP,2021-10-12,Teen,Y
+G00505,Play Game 0505,D0056,Role Playing,Free with IAP,2020-03-01,Mature 17+,Y
+G00506,Play Game 0506,D0027,Action,Free with IAP,2021-10-22,Mature 17+,Y
+G00507,Play Game 0507,D0156,Racing,Free with IAP,2024-10-16,Teen,Y
+G00508,Play Game 0508,D0071,Sports,Ad-supported,2023-01-28,Mature 17+,Y
+G00509,Play Game 0509,D0167,Racing,Free with IAP,2020-03-15,Everyone,Y
+G00510,Play Game 0510,D0154,Simulation,Subscription,2024-06-07,Mature 17+,Y
+G00511,Play Game 0511,D0128,Racing,Free with IAP,2021-04-23,Teen,Y
+G00512,Play Game 0512,D0010,Education,Subscription,2023-11-16,Teen,Y
+G00513,Play Game 0513,D0057,Casual,Paid,2020-09-01,Mature 17+,Y
+G00514,Play Game 0514,D0077,Puzzle,Ad-supported,2023-12-22,Teen,Y
+G00515,Play Game 0515,D0033,Racing,Subscription,2023-12-14,Mature 17+,Y
+G00516,Play Game 0516,D0168,Adventure,Free with IAP,2023-07-02,Mature 17+,Y
+G00517,Play Game 0517,D0108,Sports,Free with IAP,2022-09-15,Teen,Y
+G00518,Play Game 0518,D0121,Action,Ad-supported,2025-03-16,Teen,Y
+G00519,Play Game 0519,D0129,Adventure,Ad-supported,2021-09-21,Mature 17+,Y
+G00520,Play Game 0520,D0014,Puzzle,Free with IAP,2023-10-04,Teen,Y
+G00521,Play Game 0521,D0146,Role Playing,Free with IAP,2023-12-25,Everyone,Y
+G00522,Play Game 0522,D0162,Puzzle,Free with IAP,2025-05-09,Everyone,Y
+G00523,Play Game 0523,D0054,Puzzle,Paid,2024-03-24,Teen,Y
+G00524,Play Game 0524,D0200,Adventure,Free with IAP,2021-02-20,Mature 17+,Y
+G00525,Play Game 0525,D0110,Role Playing,Free with IAP,2025-07-31,Mature 17+,Y
+G00526,Play Game 0526,D0096,Action,Ad-supported,2020-01-18,Everyone,Y
+G00527,Play Game 0527,D0002,Strategy,Free with IAP,2022-02-21,Teen,Y
+G00528,Play Game 0528,D0099,Casual,Paid,2024-02-17,Everyone,Y
+G00529,Play Game 0529,D0077,Racing,Free with IAP,2020-03-02,Mature 17+,Y
+G00530,Play Game 0530,D0112,Puzzle,Free with IAP,2020-07-04,Teen,Y
+G00531,Play Game 0531,D0043,Simulation,Free with IAP,2023-06-28,Mature 17+,N
+G00532,Play Game 0532,D0055,Action,Paid,2024-02-09,Everyone,Y
+G00533,Play Game 0533,D0167,Action,Free with IAP,2023-02-19,Mature 17+,Y
+G00534,Play Game 0534,D0153,Action,Subscription,2025-10-13,Everyone,Y
+G00535,Play Game 0535,D0107,Role Playing,Free with IAP,2023-03-03,Teen,Y
+G00536,Play Game 0536,D0053,Action,Free with IAP,2024-11-14,Mature 17+,Y
+G00537,Play Game 0537,D0160,Education,Subscription,2021-04-22,Everyone,Y
+G00538,Play Game 0538,D0159,Adventure,Free with IAP,2024-10-23,Teen,Y
+G00539,Play Game 0539,D0052,Racing,Ad-supported,2023-09-28,Teen,Y
+G00540,Play Game 0540,D0076,Puzzle,Free with IAP,2020-06-08,Everyone,Y
+G00541,Play Game 0541,D0124,Sports,Free with IAP,2025-11-10,Mature 17+,Y
+G00542,Play Game 0542,D0029,Education,Subscription,2024-05-01,Everyone,Y
+G00543,Play Game 0543,D0020,Adventure,Ad-supported,2023-05-31,Teen,N
+G00544,Play Game 0544,D0076,Racing,Free with IAP,2024-11-19,Everyone,Y
+G00545,Play Game 0545,D0075,Sports,Ad-supported,2022-07-01,Teen,Y
+G00546,Play Game 0546,D0025,Action,Free with IAP,2024-06-14,Mature 17+,Y
+G00547,Play Game 0547,D0085,Sports,Ad-supported,2022-12-30,Mature 17+,Y
+G00548,Play Game 0548,D0088,Puzzle,Free with IAP,2021-07-07,Teen,Y
+G00549,Play Game 0549,D0099,Role Playing,Subscription,2024-02-18,Everyone,Y
+G00550,Play Game 0550,D0186,Action,Ad-supported,2024-03-20,Everyone,Y
+G00551,Play Game 0551,D0152,Role Playing,Ad-supported,2021-02-02,Everyone,Y
+G00552,Play Game 0552,D0200,Sports,Paid,2024-07-15,Teen,Y
+G00553,Play Game 0553,D0029,Simulation,Free with IAP,2025-04-17,Teen,Y
+G00554,Play Game 0554,D0004,Casual,Subscription,2023-06-29,Mature 17+,Y
+G00555,Play Game 0555,D0133,Casual,Subscription,2024-12-07,Teen,Y
+G00556,Play Game 0556,D0064,Role Playing,Free with IAP,2021-09-08,Everyone,Y
+G00557,Play Game 0557,D0143,Education,Free with IAP,2024-03-30,Mature 17+,Y
+G00558,Play Game 0558,D0127,Puzzle,Free with IAP,2020-06-28,Teen,Y
+G00559,Play Game 0559,D0072,Action,Free with IAP,2021-10-04,Teen,Y
+G00560,Play Game 0560,D0021,Role Playing,Free with IAP,2020-12-23,Everyone,Y
+G00561,Play Game 0561,D0115,Sports,Free with IAP,2020-06-04,Mature 17+,Y
+G00562,Play Game 0562,D0027,Simulation,Free with IAP,2026-01-01,Everyone,Y
+G00563,Play Game 0563,D0159,Racing,Ad-supported,2023-09-07,Mature 17+,Y
+G00564,Play Game 0564,D0088,Sports,Ad-supported,2023-07-03,Teen,Y
+G00565,Play Game 0565,D0197,Education,Paid,2021-12-05,Mature 17+,Y
+G00566,Play Game 0566,D0025,Strategy,Free with IAP,2022-01-08,Mature 17+,Y
+G00567,Play Game 0567,D0075,Casual,Free with IAP,2024-10-23,Everyone,Y
+G00568,Play Game 0568,D0127,Puzzle,Ad-supported,2021-05-31,Everyone,Y
+G00569,Play Game 0569,D0051,Strategy,Free with IAP,2021-08-06,Everyone,Y
+G00570,Play Game 0570,D0049,Sports,Free with IAP,2021-05-10,Everyone,Y
+G00571,Play Game 0571,D0173,Education,Free with IAP,2020-12-13,Teen,Y
+G00572,Play Game 0572,D0130,Puzzle,Ad-supported,2025-12-15,Mature 17+,Y
+G00573,Play Game 0573,D0142,Simulation,Ad-supported,2020-08-02,Mature 17+,Y
+G00574,Play Game 0574,D0046,Education,Free with IAP,2024-07-25,Everyone,Y
+G00575,Play Game 0575,D0154,Education,Ad-supported,2020-05-08,Teen,Y
+G00576,Play Game 0576,D0156,Strategy,Free with IAP,2022-02-27,Teen,Y
+G00577,Play Game 0577,D0035,Puzzle,Free with IAP,2020-04-04,Teen,Y
+G00578,Play Game 0578,D0141,Sports,Subscription,2023-07-26,Everyone,Y
+G00579,Play Game 0579,D0183,Racing,Subscription,2024-07-07,Mature 17+,Y
+G00580,Play Game 0580,D0046,Casual,Free with IAP,2022-05-22,Mature 17+,Y
+G00581,Play Game 0581,D0091,Casual,Free with IAP,2021-04-28,Mature 17+,Y
+G00582,Play Game 0582,D0137,Racing,Ad-supported,2021-04-07,Everyone,Y
+G00583,Play Game 0583,D0007,Simulation,Free with IAP,2025-05-15,Everyone,Y
+G00584,Play Game 0584,D0042,Racing,Subscription,2024-05-12,Everyone,Y
+G00585,Play Game 0585,D0076,Strategy,Subscription,2025-08-22,Teen,Y
+G00586,Play Game 0586,D0027,Education,Ad-supported,2023-06-28,Mature 17+,Y
+G00587,Play Game 0587,D0100,Strategy,Free with IAP,2022-10-11,Mature 17+,Y
+G00588,Play Game 0588,D0098,Simulation,Free with IAP,2022-07-01,Mature 17+,Y
+G00589,Play Game 0589,D0191,Racing,Free with IAP,2021-01-13,Everyone,Y
+G00590,Play Game 0590,D0181,Sports,Subscription,2023-10-20,Mature 17+,Y
+G00591,Play Game 0591,D0076,Role Playing,Free with IAP,2025-03-02,Everyone,Y
+G00592,Play Game 0592,D0189,Casual,Free with IAP,2025-07-19,Teen,Y
+G00593,Play Game 0593,D0068,Puzzle,Free with IAP,2023-02-22,Everyone,Y
+G00594,Play Game 0594,D0182,Puzzle,Free with IAP,2022-05-21,Mature 17+,Y
+G00595,Play Game 0595,D0161,Education,Ad-supported,2022-08-17,Teen,Y
+G00596,Play Game 0596,D0141,Sports,Free with IAP,2022-06-10,Mature 17+,Y
+G00597,Play Game 0597,D0048,Casual,Free with IAP,2020-05-03,Everyone,Y
+G00598,Play Game 0598,D0138,Simulation,Free with IAP,2023-07-10,Everyone,Y
+G00599,Play Game 0599,D0085,Sports,Free with IAP,2020-01-21,Teen,N
+G00600,Play Game 0600,D0193,Action,Free with IAP,2022-02-14,Teen,Y
+G00601,Play Game 0601,D0165,Education,Ad-supported,2023-04-09,Everyone,Y
+G00602,Play Game 0602,D0083,Simulation,Ad-supported,2024-09-24,Teen,Y
+G00603,Play Game 0603,D0186,Racing,Free with IAP,2020-03-16,Teen,Y
+G00604,Play Game 0604,D0131,Role Playing,Free with IAP,2022-09-05,Mature 17+,Y
+G00605,Play Game 0605,D0132,Adventure,Ad-supported,2024-02-16,Mature 17+,Y
+G00606,Play Game 0606,D0161,Adventure,Free with IAP,2023-08-12,Mature 17+,Y
+G00607,Play Game 0607,D0027,Strategy,Free with IAP,2021-02-14,Mature 17+,Y
+G00608,Play Game 0608,D0019,Puzzle,Free with IAP,2022-04-14,Everyone,Y
+G00609,Play Game 0609,D0014,Puzzle,Subscription,2025-03-19,Mature 17+,Y
+G00610,Play Game 0610,D0067,Simulation,Free with IAP,2021-06-20,Teen,Y
+G00611,Play Game 0611,D0100,Adventure,Free with IAP,2025-04-17,Mature 17+,Y
+G00612,Play Game 0612,D0180,Adventure,Free with IAP,2020-05-13,Everyone,Y
+G00613,Play Game 0613,D0176,Racing,Paid,2022-11-05,Teen,Y
+G00614,Play Game 0614,D0170,Action,Free with IAP,2020-01-08,Everyone,Y
+G00615,Play Game 0615,D0101,Casual,Free with IAP,2024-05-21,Teen,Y
+G00616,Play Game 0616,D0187,Sports,Ad-supported,2025-11-17,Mature 17+,Y
+G00617,Play Game 0617,D0037,Adventure,Free with IAP,2021-08-01,Mature 17+,Y
+G00618,Play Game 0618,D0022,Racing,Free with IAP,2022-02-23,Everyone,Y
+G00619,Play Game 0619,D0166,Casual,Free with IAP,2023-12-10,Everyone,Y
+G00620,Play Game 0620,D0065,Strategy,Free with IAP,2025-05-24,Mature 17+,Y
+G00621,Play Game 0621,D0141,Adventure,Free with IAP,2025-04-01,Teen,Y
+G00622,Play Game 0622,D0186,Education,Free with IAP,2022-04-17,Teen,Y
+G00623,Play Game 0623,D0168,Strategy,Free with IAP,2025-03-22,Everyone,Y
+G00624,Play Game 0624,D0116,Sports,Paid,2022-07-29,Mature 17+,Y
+G00625,Play Game 0625,D0145,Education,Free with IAP,2022-06-16,Teen,Y
+G00626,Play Game 0626,D0081,Strategy,Subscription,2021-02-10,Teen,Y
+G00627,Play Game 0627,D0035,Sports,Ad-supported,2020-10-24,Teen,Y
+G00628,Play Game 0628,D0079,Role Playing,Paid,2024-01-13,Mature 17+,Y
+G00629,Play Game 0629,D0072,Puzzle,Ad-supported,2023-10-20,Teen,Y
+G00630,Play Game 0630,D0161,Adventure,Subscription,2025-10-17,Mature 17+,Y
+G00631,Play Game 0631,D0149,Education,Free with IAP,2023-08-14,Everyone,Y
+G00632,Play Game 0632,D0140,Casual,Free with IAP,2024-05-03,Teen,Y
+G00633,Play Game 0633,D0198,Education,Subscription,2022-09-28,Everyone,Y
+G00634,Play Game 0634,D0131,Adventure,Free with IAP,2020-05-16,Everyone,Y
+G00635,Play Game 0635,D0158,Puzzle,Subscription,2024-06-06,Teen,Y
+G00636,Play Game 0636,D0145,Education,Subscription,2024-05-13,Mature 17+,Y
+G00637,Play Game 0637,D0092,Action,Free with IAP,2020-07-14,Everyone,Y
+G00638,Play Game 0638,D0095,Strategy,Free with IAP,2023-09-08,Mature 17+,Y
+G00639,Play Game 0639,D0093,Simulation,Free with IAP,2020-11-26,Everyone,Y
+G00640,Play Game 0640,D0167,Sports,Free with IAP,2020-02-27,Mature 17+,Y
+G00641,Play Game 0641,D0190,Racing,Paid,2024-01-20,Teen,Y
+G00642,Play Game 0642,D0094,Education,Subscription,2025-02-17,Mature 17+,Y
+G00643,Play Game 0643,D0058,Casual,Free with IAP,2022-02-18,Teen,Y
+G00644,Play Game 0644,D0155,Action,Free with IAP,2024-06-11,Teen,Y
+G00645,Play Game 0645,D0020,Casual,Paid,2023-08-19,Everyone,Y
+G00646,Play Game 0646,D0093,Education,Subscription,2024-09-04,Mature 17+,Y
+G00647,Play Game 0647,D0085,Adventure,Free with IAP,2020-08-19,Teen,Y
+G00648,Play Game 0648,D0042,Simulation,Free with IAP,2025-07-09,Everyone,Y
+G00649,Play Game 0649,D0042,Puzzle,Paid,2025-07-25,Mature 17+,Y
+G00650,Play Game 0650,D0043,Racing,Ad-supported,2020-03-17,Teen,Y
+G00651,Play Game 0651,D0145,Action,Ad-supported,2022-10-28,Everyone,Y
+G00652,Play Game 0652,D0156,Role Playing,Ad-supported,2024-02-03,Everyone,Y
+G00653,Play Game 0653,D0154,Puzzle,Subscription,2023-12-19,Mature 17+,Y
+G00654,Play Game 0654,D0068,Puzzle,Subscription,2022-02-28,Teen,Y
+G00655,Play Game 0655,D0018,Strategy,Free with IAP,2024-07-09,Everyone,Y
+G00656,Play Game 0656,D0134,Casual,Subscription,2024-04-29,Mature 17+,Y
+G00657,Play Game 0657,D0122,Education,Paid,2020-01-17,Mature 17+,Y
+G00658,Play Game 0658,D0024,Role Playing,Subscription,2025-12-28,Mature 17+,Y
+G00659,Play Game 0659,D0134,Simulation,Free with IAP,2025-07-08,Mature 17+,Y
+G00660,Play Game 0660,D0059,Role Playing,Subscription,2021-09-23,Teen,Y
+G00661,Play Game 0661,D0190,Education,Free with IAP,2024-07-02,Teen,Y
+G00662,Play Game 0662,D0060,Adventure,Free with IAP,2021-06-03,Teen,Y
+G00663,Play Game 0663,D0182,Action,Paid,2024-09-06,Mature 17+,Y
+G00664,Play Game 0664,D0168,Strategy,Subscription,2022-06-18,Teen,Y
+G00665,Play Game 0665,D0040,Simulation,Subscription,2023-02-28,Teen,Y
+G00666,Play Game 0666,D0109,Education,Free with IAP,2022-11-30,Mature 17+,Y
+G00667,Play Game 0667,D0053,Simulation,Paid,2020-08-04,Everyone,Y
+G00668,Play Game 0668,D0143,Role Playing,Free with IAP,2022-07-25,Mature 17+,Y
+G00669,Play Game 0669,D0181,Simulation,Subscription,2024-09-01,Mature 17+,Y
+G00670,Play Game 0670,D0180,Puzzle,Free with IAP,2020-04-20,Teen,Y
+G00671,Play Game 0671,D0141,Education,Subscription,2025-06-02,Everyone,Y
+G00672,Play Game 0672,D0163,Action,Ad-supported,2024-05-16,Teen,Y
+G00673,Play Game 0673,D0112,Adventure,Free with IAP,2023-07-08,Teen,Y
+G00674,Play Game 0674,D0010,Simulation,Ad-supported,2021-07-05,Mature 17+,Y
+G00675,Play Game 0675,D0074,Education,Free with IAP,2024-01-15,Mature 17+,Y
+G00676,Play Game 0676,D0003,Strategy,Ad-supported,2020-03-11,Teen,Y
+G00677,Play Game 0677,D0154,Casual,Free with IAP,2023-05-29,Mature 17+,Y
+G00678,Play Game 0678,D0010,Sports,Free with IAP,2025-12-31,Everyone,Y
+G00679,Play Game 0679,D0071,Simulation,Free with IAP,2021-07-28,Teen,Y
+G00680,Play Game 0680,D0133,Action,Subscription,2025-03-26,Everyone,Y
+G00681,Play Game 0681,D0186,Casual,Ad-supported,2022-02-06,Teen,Y
+G00682,Play Game 0682,D0071,Strategy,Paid,2023-10-28,Teen,Y
+G00683,Play Game 0683,D0148,Action,Free with IAP,2021-06-09,Mature 17+,Y
+G00684,Play Game 0684,D0019,Casual,Free with IAP,2024-09-09,Mature 17+,Y
+G00685,Play Game 0685,D0138,Education,Free with IAP,2021-01-14,Teen,Y
+G00686,Play Game 0686,D0198,Strategy,Subscription,2020-11-09,Mature 17+,Y
+G00687,Play Game 0687,D0151,Action,Free with IAP,2023-02-10,Everyone,Y
+G00688,Play Game 0688,D0057,Strategy,Ad-supported,2021-05-18,Teen,Y
+G00689,Play Game 0689,D0003,Racing,Free with IAP,2024-12-17,Teen,Y
+G00690,Play Game 0690,D0088,Adventure,Paid,2024-01-01,Teen,Y
+G00691,Play Game 0691,D0056,Education,Free with IAP,2023-11-15,Teen,Y
+G00692,Play Game 0692,D0061,Strategy,Ad-supported,2023-09-08,Everyone,Y
+G00693,Play Game 0693,D0064,Education,Free with IAP,2024-10-22,Everyone,Y
+G00694,Play Game 0694,D0174,Role Playing,Paid,2025-07-12,Teen,Y
+G00695,Play Game 0695,D0081,Role Playing,Ad-supported,2022-12-03,Teen,Y
+G00696,Play Game 0696,D0196,Casual,Free with IAP,2023-07-07,Mature 17+,Y
+G00697,Play Game 0697,D0135,Simulation,Free with IAP,2025-08-21,Mature 17+,Y
+G00698,Play Game 0698,D0176,Puzzle,Free with IAP,2024-08-26,Mature 17+,Y
+G00699,Play Game 0699,D0081,Action,Free with IAP,2023-08-22,Teen,Y
+G00700,Play Game 0700,D0084,Sports,Paid,2023-02-03,Everyone,Y
+G00701,Play Game 0701,D0061,Racing,Free with IAP,2022-02-26,Teen,Y
+G00702,Play Game 0702,D0109,Strategy,Free with IAP,2021-10-30,Teen,Y
+G00703,Play Game 0703,D0072,Role Playing,Free with IAP,2024-07-13,Mature 17+,Y
+G00704,Play Game 0704,D0026,Racing,Ad-supported,2021-02-26,Teen,Y
+G00705,Play Game 0705,D0190,Puzzle,Free with IAP,2025-11-23,Everyone,Y
+G00706,Play Game 0706,D0035,Casual,Free with IAP,2022-06-18,Teen,Y
+G00707,Play Game 0707,D0144,Education,Free with IAP,2024-11-22,Mature 17+,Y
+G00708,Play Game 0708,D0056,Racing,Free with IAP,2024-12-03,Teen,Y
+G00709,Play Game 0709,D0067,Sports,Free with IAP,2023-02-11,Teen,Y
+G00710,Play Game 0710,D0032,Sports,Ad-supported,2023-10-10,Mature 17+,Y
+G00711,Play Game 0711,D0167,Casual,Free with IAP,2022-10-24,Teen,Y
+G00712,Play Game 0712,D0131,Role Playing,Subscription,2020-12-28,Everyone,Y
+G00713,Play Game 0713,D0074,Role Playing,Paid,2024-05-18,Everyone,Y
+G00714,Play Game 0714,D0087,Simulation,Paid,2021-06-19,Everyone,Y
+G00715,Play Game 0715,D0088,Strategy,Free with IAP,2022-09-26,Mature 17+,Y
+G00716,Play Game 0716,D0166,Simulation,Free with IAP,2021-01-05,Teen,Y
+G00717,Play Game 0717,D0134,Role Playing,Free with IAP,2023-12-10,Everyone,Y
+G00718,Play Game 0718,D0061,Racing,Ad-supported,2025-02-08,Everyone,Y
+G00719,Play Game 0719,D0027,Adventure,Free with IAP,2020-09-11,Mature 17+,Y
+G00720,Play Game 0720,D0198,Simulation,Free with IAP,2025-01-26,Everyone,Y
+G00721,Play Game 0721,D0040,Adventure,Subscription,2021-08-19,Teen,Y
+G00722,Play Game 0722,D0189,Racing,Free with IAP,2024-08-02,Everyone,Y
+G00723,Play Game 0723,D0044,Action,Free with IAP,2022-01-01,Teen,Y
+G00724,Play Game 0724,D0120,Casual,Ad-supported,2021-01-05,Everyone,Y
+G00725,Play Game 0725,D0179,Casual,Free with IAP,2020-11-18,Mature 17+,Y
+G00726,Play Game 0726,D0145,Simulation,Free with IAP,2020-01-07,Teen,Y
+G00727,Play Game 0727,D0124,Casual,Free with IAP,2024-12-31,Teen,Y
+G00728,Play Game 0728,D0106,Racing,Free with IAP,2025-11-19,Everyone,Y
+G00729,Play Game 0729,D0195,Puzzle,Free with IAP,2020-09-28,Mature 17+,Y
+G00730,Play Game 0730,D0126,Role Playing,Free with IAP,2021-03-05,Teen,Y
+G00731,Play Game 0731,D0002,Casual,Free with IAP,2021-05-21,Mature 17+,Y
+G00732,Play Game 0732,D0064,Puzzle,Subscription,2021-08-19,Teen,Y
+G00733,Play Game 0733,D0021,Simulation,Paid,2020-03-17,Mature 17+,Y
+G00734,Play Game 0734,D0176,Racing,Free with IAP,2020-01-15,Teen,Y
+G00735,Play Game 0735,D0018,Puzzle,Free with IAP,2024-10-06,Mature 17+,Y
+G00736,Play Game 0736,D0116,Racing,Subscription,2020-06-26,Everyone,Y
+G00737,Play Game 0737,D0039,Action,Ad-supported,2025-10-03,Everyone,Y
+G00738,Play Game 0738,D0073,Racing,Free with IAP,2021-02-01,Mature 17+,Y
+G00739,Play Game 0739,D0024,Puzzle,Free with IAP,2023-07-27,Teen,Y
+G00740,Play Game 0740,D0128,Sports,Free with IAP,2025-08-25,Teen,Y
+G00741,Play Game 0741,D0193,Puzzle,Free with IAP,2021-08-08,Everyone,Y
+G00742,Play Game 0742,D0047,Strategy,Ad-supported,2023-03-14,Teen,Y
+G00743,Play Game 0743,D0032,Strategy,Free with IAP,2021-01-13,Everyone,Y
+G00744,Play Game 0744,D0009,Strategy,Free with IAP,2024-12-13,Mature 17+,Y
+G00745,Play Game 0745,D0054,Role Playing,Free with IAP,2022-07-03,Teen,Y
+G00746,Play Game 0746,D0187,Action,Subscription,2020-02-29,Everyone,Y
+G00747,Play Game 0747,D0164,Racing,Free with IAP,2025-06-02,Mature 17+,Y
+G00748,Play Game 0748,D0029,Strategy,Paid,2022-05-13,Everyone,Y
+G00749,Play Game 0749,D0071,Education,Free with IAP,2023-04-12,Everyone,Y
+G00750,Play Game 0750,D0149,Role Playing,Subscription,2024-04-07,Teen,Y
+G00751,Play Game 0751,D0064,Puzzle,Free with IAP,2022-03-17,Mature 17+,Y
+G00752,Play Game 0752,D0092,Puzzle,Subscription,2024-10-19,Everyone,Y
+G00753,Play Game 0753,D0082,Casual,Subscription,2022-02-09,Teen,Y
+G00754,Play Game 0754,D0006,Simulation,Free with IAP,2024-06-29,Teen,Y
+G00755,Play Game 0755,D0125,Role Playing,Paid,2020-07-04,Everyone,Y
+G00756,Play Game 0756,D0140,Sports,Free with IAP,2020-10-01,Teen,Y
+G00757,Play Game 0757,D0154,Casual,Free with IAP,2020-01-18,Everyone,Y
+G00758,Play Game 0758,D0068,Casual,Free with IAP,2025-12-30,Mature 17+,Y
+G00759,Play Game 0759,D0188,Puzzle,Ad-supported,2021-12-02,Mature 17+,Y
+G00760,Play Game 0760,D0185,Adventure,Subscription,2021-08-28,Everyone,Y
+G00761,Play Game 0761,D0128,Casual,Free with IAP,2022-10-30,Teen,Y
+G00762,Play Game 0762,D0083,Adventure,Free with IAP,2025-04-03,Everyone,Y
+G00763,Play Game 0763,D0034,Puzzle,Ad-supported,2023-09-27,Everyone,Y
+G00764,Play Game 0764,D0026,Action,Paid,2021-08-24,Mature 17+,Y
+G00765,Play Game 0765,D0160,Education,Free with IAP,2021-11-23,Everyone,Y
+G00766,Play Game 0766,D0019,Action,Ad-supported,2023-08-31,Mature 17+,Y
+G00767,Play Game 0767,D0021,Role Playing,Ad-supported,2025-04-28,Teen,Y
+G00768,Play Game 0768,D0107,Sports,Subscription,2025-05-08,Mature 17+,Y
+G00769,Play Game 0769,D0011,Adventure,Ad-supported,2025-02-16,Everyone,Y
+G00770,Play Game 0770,D0025,Adventure,Subscription,2020-01-16,Teen,Y
+G00771,Play Game 0771,D0135,Strategy,Paid,2023-12-31,Mature 17+,Y
+G00772,Play Game 0772,D0107,Adventure,Subscription,2021-12-27,Mature 17+,Y
+G00773,Play Game 0773,D0171,Simulation,Ad-supported,2024-02-18,Everyone,Y
+G00774,Play Game 0774,D0130,Sports,Subscription,2020-01-07,Mature 17+,Y
+G00775,Play Game 0775,D0091,Sports,Paid,2022-05-13,Teen,Y
+G00776,Play Game 0776,D0163,Simulation,Ad-supported,2022-05-18,Mature 17+,Y
+G00777,Play Game 0777,D0140,Strategy,Free with IAP,2023-02-26,Teen,Y
+G00778,Play Game 0778,D0115,Simulation,Free with IAP,2025-08-13,Teen,Y
+G00779,Play Game 0779,D0133,Puzzle,Ad-supported,2022-08-14,Everyone,Y
+G00780,Play Game 0780,D0057,Strategy,Ad-supported,2025-10-05,Mature 17+,Y
+G00781,Play Game 0781,D0142,Casual,Paid,2024-04-08,Everyone,Y
+G00782,Play Game 0782,D0092,Puzzle,Free with IAP,2021-11-20,Mature 17+,Y
+G00783,Play Game 0783,D0066,Racing,Free with IAP,2021-07-09,Mature 17+,Y
+G00784,Play Game 0784,D0188,Adventure,Subscription,2020-08-04,Everyone,Y
+G00785,Play Game 0785,D0177,Education,Ad-supported,2024-12-07,Mature 17+,Y
+G00786,Play Game 0786,D0010,Education,Free with IAP,2025-05-17,Teen,Y
+G00787,Play Game 0787,D0112,Simulation,Ad-supported,2024-08-26,Everyone,Y
+G00788,Play Game 0788,D0155,Action,Paid,2021-09-18,Everyone,Y
+G00789,Play Game 0789,D0011,Sports,Free with IAP,2024-04-29,Teen,Y
+G00790,Play Game 0790,D0057,Puzzle,Free with IAP,2021-08-06,Teen,Y
+G00791,Play Game 0791,D0148,Casual,Free with IAP,2021-02-27,Teen,Y
+G00792,Play Game 0792,D0038,Puzzle,Free with IAP,2020-08-31,Mature 17+,Y
+G00793,Play Game 0793,D0141,Simulation,Free with IAP,2021-07-14,Mature 17+,Y
+G00794,Play Game 0794,D0179,Puzzle,Subscription,2020-08-11,Mature 17+,Y
+G00795,Play Game 0795,D0102,Education,Free with IAP,2020-02-15,Everyone,Y
+G00796,Play Game 0796,D0069,Simulation,Free with IAP,2024-12-31,Everyone,Y
+G00797,Play Game 0797,D0109,Sports,Free with IAP,2022-05-29,Teen,Y
+G00798,Play Game 0798,D0007,Racing,Free with IAP,2022-01-30,Mature 17+,Y
+G00799,Play Game 0799,D0114,Education,Free with IAP,2025-07-02,Everyone,Y
+G00800,Play Game 0800,D0096,Puzzle,Subscription,2025-01-15,Everyone,Y

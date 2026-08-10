@@ -1,0 +1,41 @@
+{
+  "domain": "spend",
+  "description": "Governed definitions for transaction and spend analytics.",
+
+  "approved_data_source": "business_marts.spend_daily",
+
+  "grain": [
+    "date_key",
+    "country_key",
+    "device_key"
+  ],
+
+  "metrics": {
+
+    "successful_spend_usd": {
+      "description": "Total monetary value of successful transactions.",
+      "column": "successful_spend_usd"
+    },
+
+    "transaction_success_rate": {
+      "description": "Percentage of transaction attempts that completed successfully.",
+      "column": "transaction_success_rate"
+    },
+
+    "refund_rate": {
+      "description": "Percentage of transaction attempts classified as refunded.",
+      "column": "refund_rate"
+    },
+
+    "failed_transactions": {
+      "description": "Number of failed transaction attempts.",
+      "column": "failed_transactions"
+    }
+  },
+
+  "allowed_dimensions": [
+    "date",
+    "country",
+    "device"
+  ]
+}

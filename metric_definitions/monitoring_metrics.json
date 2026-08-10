@@ -1,0 +1,40 @@
+{
+  "domain": "monitoring_and_rca",
+
+  "approved_data_source": "monitoring.rca_summary",
+
+  "metrics": {
+
+    "buyer_change_percentage": {
+      "column": "buyer_change_percentage"
+    },
+
+    "spend_change_percentage": {
+      "column": "spend_change_percentage"
+    },
+
+    "transaction_failure_rate": {
+      "column": "transaction_failure_rate"
+    },
+
+    "install_failure_rate": {
+      "column": "install_failure_rate"
+    },
+
+    "crash_rate": {
+      "column": "crash_rate"
+    },
+
+    "failed_pipeline_runs": {
+      "column": "failed_pipeline_runs"
+    },
+
+    "sla_breaches": {
+      "column": "sla_breaches"
+    },
+
+    "preliminary_root_cause_category": {
+      "column": "preliminary_root_cause_category"
+    }
+  }
+}

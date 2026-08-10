@@ -1,0 +1,36 @@
+{
+  "domain": "game_performance",
+
+  "approved_data_source": "business_marts.game_performance_daily",
+
+  "grain": [
+    "date_key",
+    "game_key"
+  ],
+
+  "metrics": {
+    "buyers": {
+      "column": "buyers"
+    },
+
+    "revenue_usd": {
+      "column": "revenue_usd"
+    },
+
+    "total_installs": {
+      "column": "total_installs"
+    },
+
+    "install_failure_rate": {
+      "column": "install_failure_rate"
+    },
+
+    "total_sessions": {
+      "column": "total_sessions"
+    },
+
+    "crash_rate": {
+      "column": "crash_rate"
+    }
+  }
+}

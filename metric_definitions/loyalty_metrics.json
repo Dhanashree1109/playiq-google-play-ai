@@ -1,0 +1,42 @@
+{
+  "domain": "loyalty",
+  "description": "Prototype governed definitions for user loyalty analytics.",
+
+  "approved_data_source": "business_marts.user_loyalty",
+
+  "grain": [
+    "user_key"
+  ],
+
+  "metrics": {
+
+    "total_purchases": {
+      "description": "Lifetime number of successful monetary purchases.",
+      "column": "total_purchases"
+    },
+
+    "lifetime_spend_usd": {
+      "description": "Lifetime successful monetary spend.",
+      "column": "lifetime_spend_usd"
+    },
+
+    "days_since_last_purchase": {
+      "description": "Number of days between the analysis date and the user's most recent successful purchase.",
+      "column": "days_since_last_purchase"
+    },
+
+    "loyalty_status": {
+      "description": "Prototype behavioral loyalty classification.",
+      "column": "loyalty_status",
+
+      "classification_rules": {
+        "LOYAL": "At least 3 successful purchases with purchase history spanning at least 30 days.",
+        "REPEAT": "At least 2 successful purchases but does not meet the LOYAL rule.",
+        "ONE_TIME": "Exactly 1 successful purchase.",
+        "NON_BUYER": "No successful monetary purchases."
+      }
+    }
+  },
+
+  "note": "Loyalty classification is a prototype project definition and is not presented as a Google internal metric definition."
+}

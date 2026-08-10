@@ -1,0 +1,21 @@
+country_id,country_name,region,currency_code
+C001,United States,North America,USD
+C002,India,Asia,INR
+C003,Brazil,South America,BRL
+C004,United Kingdom,Europe,GBP
+C005,Germany,Europe,EUR
+C006,France,Europe,EUR
+C007,Canada,North America,CAD
+C008,Australia,Oceania,AUD
+C009,Japan,Asia,JPY
+C010,South Korea,Asia,KRW
+C011,Mexico,North America,MXN
+C012,Indonesia,Asia,IDR
+C013,Philippines,Asia,PHP
+C014,Spain,Europe,EUR
+C015,Italy,Europe,EUR
+C016,Netherlands,Europe,EUR
+C017,Sweden,Europe,SEK
+C018,Singapore,Asia,SGD
+C019,Turkey,Europe/Asia,TRY
+C020,South Africa,Africa,ZAR

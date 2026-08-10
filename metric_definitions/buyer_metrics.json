@@ -1,0 +1,41 @@
+{
+  "domain": "buyer",
+  "description": "Governed definitions for buyer analytics.",
+
+  "approved_data_source": "business_marts.buyer_daily",
+
+  "grain": [
+    "date_key",
+    "country_key",
+    "device_key"
+  ],
+
+  "metrics": {
+
+    "total_buyers": {
+      "description": "Distinct users completing at least one successful monetary transaction.",
+      "column": "total_buyers"
+    },
+
+    "new_buyers": {
+      "description": "Buyers whose first successful monetary transaction occurred on the reporting date.",
+      "column": "new_buyers"
+    },
+
+    "returning_buyers": {
+      "description": "Buyers who completed a successful purchase before the reporting date and purchased again.",
+      "column": "returning_buyers"
+    },
+
+    "average_spend_per_buyer": {
+      "description": "Successful spend divided by distinct buyers.",
+      "column": "average_spend_per_buyer"
+    }
+  },
+
+  "allowed_dimensions": [
+    "date",
+    "country",
+    "device"
+  ]
+}

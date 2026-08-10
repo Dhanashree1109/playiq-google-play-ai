@@ -1,0 +1,9 @@
+device_id,device_name,operating_system,device_category
+DV001,Android Phone,Android,Mobile
+DV002,Android Tablet,Android,Tablet
+DV003,Chromebook,ChromeOS,Laptop
+DV004,Google TV,Android TV,TV
+DV005,Wear OS,Wear OS,Wearable
+DV006,Foldable Phone,Android,Mobile
+DV007,Gaming Handheld,Android,Handheld
+DV008,Desktop Web,Web,Desktop
